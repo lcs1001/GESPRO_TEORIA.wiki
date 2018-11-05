@@ -15,3 +15,5 @@ Utiliza alguna heramienta que te permita definir un gráfico con diseño concept
 **Preguntas de comprensión** (1-5 preguntas de texto abierto)
 
 **Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)**
+* [Los 12 principios detrás del Manifiesto Ágil](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/).
+        
