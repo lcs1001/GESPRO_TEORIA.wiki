@@ -1,3 +1,5 @@
+**Resumen de contenidos**
+
 **Glosario de términos**
 * Crisis del software:
 * Ingeniería del software:
@@ -10,3 +12,5 @@
 **Diagrama conceptual**
 
 **Preguntas de comprensión**
+
+**Enlaces de interés de la página Agile Alliance**
