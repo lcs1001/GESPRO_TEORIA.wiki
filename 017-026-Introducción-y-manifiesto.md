@@ -1,4 +1,14 @@
 ## Resumen de contenidos
+Scrum no es una metodología,es un marco de trabajo por lo que no te dirá exactamente que debes hacer. Depende del uso que cada persona haga de Scrum, se podrá sacar mayor cantidad de detalles y podrá adaptarse a unas diferentes situaciones.
+
+Las Pilas de producto, el corazón de Scrum, es una lista priorizada de requisitos, historias, funcionalidades o, en definitiva, cosas que el cliente quiere, descritas usando la terminología del cliente, también llamado historias o elementos de la Pila.
+Estas historias incluyen varios campos que son: ID,nombre,importancia,estimación inicial, como probarlo y notas. Además, se disponen de campos adicionales como la categoría.
+
+Algo importante a la hora de prepararse para la planificación de Sprint es asegurarse que la Pila de Producto está perfectamente lista a antes de la reunión de planificada, esto quiere decir que:La pila debe existir, debe haber un dueño de Producto (por cada producto) , que todos los elementos importantes deben tener diferentes ratios de importancia y que el dueño de producto debe comprender cada historia.
+
+Una vez realizado esto se podrá proceder a la planificación de Sprint, lo cual se basa en una reunión crítica y con un gran peso en el Scrum. Su objetivo es proporcionar al equipo la suficiente información como para que puedan trabajar sin interrupciones  durante un tiempo y ofrecer al Dueño de Producto una cierta confianza. Una mala ejecución de la planificación de Sprint puede arruinar todo el Sprint.
+
+Es importante que el Dueño del Producto asista debido a dos variables esenciales en la planificación que son determinados por él: el alcance y la importancia.Mientras que la estimación la proporciona el equipo. Durante la planificación estas variables son ajustadas de forma continua. Además de estas variables existen otras dos: calidad externa y calidad interna, no negociable e indispensable.
 
 ## Glosario de términos (8-15 términos)
 * **Crisis del software**:
