@@ -1,6 +1,6 @@
-Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad de Burgos del Grado de Ingeniería Informática
+Somos el equipo de trabajo F de la Universidad de Burgos del Grado de Ingeniería Informática
 
-
+![](https://github.com/lcs1001/GESPRO_TEORIA/blob/master/Foto_Grupo.jpeg)
 
 Diana Bringas Ochoa @dbo1001
 
