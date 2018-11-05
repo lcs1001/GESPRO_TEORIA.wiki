@@ -1,6 +1,6 @@
 **Resumen de contenidos**
 
-**Glosario de términos**
+**Glosario de términos** (8-15 términos)
 * Crisis del software:
 * Ingeniería del software:
 * SWEEBOK:
@@ -12,6 +12,6 @@
 **Diagrama conceptual**
 Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
 
-**Preguntas de comprensión**
+**Preguntas de comprensión** (1-5 preguntas de texto abierto)
 
 **Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)**
