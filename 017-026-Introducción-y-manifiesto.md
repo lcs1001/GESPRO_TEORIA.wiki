@@ -11,8 +11,8 @@
 * Métodos Ágiles: son la alternativa a las metodologías formales, y son CMM-SW (precursor de CMMI), PMI, SPICE (proyecto inicial de ISO 15504) y más.
 * Conocimiento explícito (clasificación Nonaka y Takeuchi): conocimiento contenido en los procesos y la tecnología.
 * Conocimiento tácito (clasificación Nonaka y Takeuchi): conocimiento contenido en la persona.
-* Proceso de trabajo: proceso cuando tiene el conocimiento clave que opera en sistemas de conocimiento explícito.
-* Rutina de trabajo: ayuda a las personas y opera en sistemas de conocimiento tácito.
+* Proceso de trabajo: procedimiento de trabajo que contiene la mayor parte del conocimiento necesario para obtener el resultado (conocimiento explícito).
+* Rutina de trabajo: procedimiento de trabajo en que las personas son las poseedoras del conocimiento clave para obtener el resultado (conocimiento tácito).
 
 
 **Diagrama conceptual**
