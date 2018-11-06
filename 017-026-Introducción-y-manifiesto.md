@@ -1,5 +1,5 @@
 ## Resumen de contenidos
-Scrum no es una metodología,es un marco de trabajo por lo que no te dirá exactamente que debes hacer. Depende del uso que cada persona haga de Scrum, se podrá sacar mayor cantidad de detalles y podrá adaptarse a unas diferentes situaciones.
+Scrum no es una metodología, es un marco de trabajo por lo que no te dirá exactamente que debes hacer. Depende del uso qué cada persona haga de Scrum, se podrá sacar mayor cantidad de detalles y podrá adaptarse a unas diferentes situaciones.
 
 Las Pilas de producto, el corazón de Scrum, es una lista priorizada de requisitos, historias, funcionalidades o, en definitiva, cosas que el cliente quiere, descritas usando la terminología del cliente, también llamado historias o elementos de la Pila.
 Estas historias incluyen varios campos que son: ID,nombre,importancia,estimación inicial, como probarlo y notas. Además, se disponen de campos adicionales como la categoría.
