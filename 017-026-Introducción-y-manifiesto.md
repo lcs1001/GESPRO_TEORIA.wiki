@@ -30,6 +30,10 @@ Es importante que el Dueño del Producto asista debido a dos variables esenciale
 Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
+* ¿Cuál es la diferencia entre un test de aceptación y una prueba unitaria?
+* ¿Qué es el desarrollo de software ágil? 
+* ¿En qué beneficia las historias de usuarios?
+* ¿Qué es el tablero Kanban?
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 * [Los 12 principios detrás del Manifiesto Ágil](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/).
