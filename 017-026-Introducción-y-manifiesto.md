@@ -15,9 +15,9 @@ Es importante que el Dueño del Producto asista debido a dos variables esenciale
 * **Ingeniería del software**: Se podría considerar como una de las estrategias más importantes para resolver la crisis del software. Permite aplicar un enfoque sistemático al desarrollo y mantenimiento del software.
 * **SWEBOK**: Es el proyecto más aceptado para definir las áreas de conocimiento que engloban toda la ingeniería del software. Se podría decir que es el más importante del momento
 * **Gestión de proyectos predictiva**: Es una disciplina formal para la gestión que se fundamenta en la planificación,ejecución y el seguimiento a través de procesos sistemáticos.
-* **Manifiesto ágil**:
-* **Producción basada en procesos**:
-* **Factores de producción**:
+* **Manifiesto ágil**: Contiene diferentes principios sobre los mejores métodos para desarrollar software, y a su vez, ayudar a otros a que puedan desarrollarlo de una manera más clara y sencilla.
+* **Producción basada en procesos**: Argumenta que la calidad de procesos con los que se realiza un proyecto depende directamente en la calidad final del mismo.
+* **Factores de producción**: Los factores de producción pasan a ser las personas, los procesos y la tecnología, después de implementar Scrum Manager.
 * **Métodos Ágiles**: son la alternativa a las metodologías formales, y son CMM-SW (precursor de CMMI), PMI, SPICE (proyecto inicial de ISO 15504) y más.
 * **Conocimiento explícito** (clasificación Nonaka y Takeuchi): conocimiento contenido en los procesos y la tecnología.
 * **Conocimiento tácito** (clasificación Nonaka y Takeuchi): conocimiento contenido en la persona.
