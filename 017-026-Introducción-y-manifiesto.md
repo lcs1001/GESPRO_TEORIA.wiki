@@ -1,14 +1,15 @@
 ## Resumen de contenidos
-Scrum no es una metodología, es un marco de trabajo por lo que no te dirá exactamente que debes hacer. Depende del uso qué cada persona haga de Scrum, se podrá sacar mayor cantidad de detalles y podrá adaptarse a unas diferentes situaciones.
+El desarrollo de software es una actividad compleja y reciente. Actualmente hay 4 factores a destacar en cuanto al incremento en la industria del hardware, tres de ellos como consecuencia de la ley de Moore: incremento de la capacidad de operación, miniaturización y reducción de los costes. Además del avance de las comunicaciones entre sistemas. 
 
-Las Pilas de producto, el corazón de Scrum, es una lista priorizada de requisitos, historias, funcionalidades o, en definitiva, cosas que el cliente quiere, descritas usando la terminología del cliente, también llamado historias o elementos de la Pila.
-Estas historias incluyen varios campos que son: ID,nombre,importancia,estimación inicial, como probarlo y notas. Además, se disponen de campos adicionales como la categoría.
+Un problema muy frecuente es que los proyectos suelen tardar más de lo planeado, sobrepasan el presupuesto o tienen problemas de funcionamiento. Después de muchos esfuerzos se consiguió desarrollar tres áreas de conocimiento para hacer frente a la crisis del software: la ingeniería del software, la gestión predictiva de proyectos y la producción basada en procesos.
 
-Algo importante a la hora de prepararse para la planificación de Sprint es asegurarse que la Pila de Producto está perfectamente lista a antes de la reunión de planificada, esto quiere decir que:La pila debe existir, debe haber un dueño de Producto (por cada producto) , que todos los elementos importantes deben tener diferentes ratios de importancia y que el dueño de producto debe comprender cada historia.
+Se propuso una optativa ante las metodologías formales, consideradas demasiado rígidas y con una fuerte dependencia a las planificaciones, los métodos Ágiles . Estos métodos están basados en 4 postulados que valoran más:  a los individuos y su interacción que, a los procesos y las herramientas, el software que funciona que la documentación exhaustiva, la colaboración con el cliente que la negociación contractual y la respuesta al cambio que el seguimiento de un plan.
 
-Una vez realizado esto se podrá proceder a la planificación de Sprint, lo cual se basa en una reunión crítica y con un gran peso en el Scrum. Su objetivo es proporcionar al equipo la suficiente información como para que puedan trabajar sin interrupciones  durante un tiempo y ofrecer al Dueño de Producto una cierta confianza. Una mala ejecución de la planificación de Sprint puede arruinar todo el Sprint.
+Según Scrum Manager una empresa se debe gestionar como una realidad única y no como un conjunto de departamentos y comunicados.
 
-Es importante que el Dueño del Producto asista debido a dos variables esenciales en la planificación que son determinados por él: el alcance y la importancia.Mientras que la estimación la proporciona el equipo. Durante la planificación estas variables son ajustadas de forma continua. Además de estas variables existen otras dos: calidad externa y calidad interna, no negociable e indispensable.
+Dos aspectos a realizar antes de la implantación de un modelo ágil son: realizar un análisis del perfil de producción y de la identidad de la empresa y un diseño y una estrategia de implantación tomando el criterio de flexibilidad de Scrum Manager. Las áreas de organización a gestionar de forma sistémica en la implantación o mejora de modelos de producción son: Management, proyecto y producto.
+
+Scrum Manager reconsidera el triángulo clásico de los factores de producción, siendo ahora personas, procesos y tecnología. Describe qué cosas deben hacerse en lugar de como deben hacerse.
 
 ## Glosario de términos (8-15 términos)
 * **Crisis del software**: Se relaciona con todos los problemas que ha tenido el software, debido a una eficacia débil a la hora de realizar cualquier programa software.
