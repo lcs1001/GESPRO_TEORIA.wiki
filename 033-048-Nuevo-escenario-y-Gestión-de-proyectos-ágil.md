@@ -21,6 +21,15 @@ Características ambientales en las empresas que desarrollan los nuevos producto
 
 > **Gestión de proyectos Ágil**
 
+El interés por el desarrollo ágil comenzó en la década de los 80, y no fue hasta la década de los 90 cuando distintos profesionales del software incorporaron sus principios para desarrollar estas implementaciones ágiles. 
+
+La gestión ágil de proyectos es un enfoque iterativo para planificar y guiar los procesos del proyecto, se completa en pequeñas secciones llamadas iteraciones. Se basa en la adaptación antes que en la anticipación, prevaleciendo los valores de visión, exploración y adaptación.
+
+Los principales objetivos de la gestión ágil son: la reducción del tiempo de desarrollo de un determinado proyecto, la agilidad, la flexibilidad y la fiabilidad del proyecto completo.
+
+Esta gestión ágil se basa en los principios del manifiesto ágil, y se centra en el valor. Estos principios son dan importancia a las personas, los resultados o la colaboración con el cliente por encima de cosas como los procesos, las negociaciones o la documentación.
+
+
 **Glosario de términos** (8-15 términos)
 * **Ciclo de vida en cascada**: ciclo de vida en el que el proyecto se divide en fases que se ejecutan de forma secuencial.
 * **The New New Product Development Game**: Es un modelo de trabajo segmentado por especialización de funciones.
