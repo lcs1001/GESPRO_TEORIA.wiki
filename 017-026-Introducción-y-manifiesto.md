@@ -36,10 +36,9 @@ El link directo a draw.io
 
 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
-* ¿Cuál es la diferencia entre un test de aceptación y una prueba unitaria?
-* ¿Qué es el desarrollo de software ágil? 
-* ¿En qué beneficia las historias de usuarios?
-* ¿Qué es el tablero Kanban?
+* ¿Cuál es la diferencia entre la gestión de proyectos predictiva y la basada en procesos?
+* ¿Qué es el desarrollo de software ágil?
+* ¿Para qué nos sirve cuestionarnos todo lo conocido?
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 * [Los 12 principios detrás del Manifiesto Ágil](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/).
