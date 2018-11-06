@@ -28,6 +28,8 @@ Características ambientales en las empresas que desarrollan los nuevos producto
 * **Solapamiento rugby**: solapamiento que deja perdido por completo el concepto de fases y en el que el equipo trabaja concurrentemente en todas las actividades desde el primer día.
 * **Control sutil**: creación de un ecosistema que potencia y desarrolla el "autocontrol entre iguales",  como consecuencia de la responsabilidad y del gusto por el trabajo realizado. 
 * **Equipos auto-organizados**: son equipos sin roles de gestión ni pautas de asignación de tareas. Tienen autonomía, auto-superación y auto-enriquecimiento.
+* **Mantenimiento**: La denominado "matenimiento" supone la continuidad del proyecto en ciclos incrementales hasta la siguiente version para ir acercandose una vison final de producto.
+* **Equipos auto-organizados**: son equipos sin roles de gestión ni pautas de asignación de tareas. Tienen autonomía, auto-superación y auto-enriquecimiento.
 
 **Diagrama conceptual**
 
