@@ -11,10 +11,10 @@ Una vez realizado esto se podrá proceder a la planificación de Sprint, lo cual
 Es importante que el Dueño del Producto asista debido a dos variables esenciales en la planificación que son determinados por él: el alcance y la importancia.Mientras que la estimación la proporciona el equipo. Durante la planificación estas variables son ajustadas de forma continua. Además de estas variables existen otras dos: calidad externa y calidad interna, no negociable e indispensable.
 
 ## Glosario de términos (8-15 términos)
-* **Crisis del software**:
-* **Ingeniería del software**:
-* **SWEBOK**:
-* **Gestión de proyectos predictiva**:
+* **Crisis del software**: Se relaciona con todos los problemas que ha tenido el software, debido a una eficacia débil a la hora de realizar cualquier programa software.
+* **Ingeniería del software**: Se podría considerar como una de las estrategias más importantes para resolver la crisis del software. Permite aplicar un enfoque sistemático al desarrollo y mantenimiento del software.
+* **SWEBOK**: Es el proyecto más aceptado para definir las áreas de conocimiento que engloban toda la ingeniería del software. Se podría decir que es el más importante del momento
+* **Gestión de proyectos predictiva**: Es una disciplina formal para la gestión que se fundamenta en la planificación,ejecución y el seguimiento a través de procesos sistemáticos.
 * **Manifiesto ágil**:
 * **Producción basada en procesos**:
 * **Factores de producción**:
