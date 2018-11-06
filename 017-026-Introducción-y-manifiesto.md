@@ -30,6 +30,7 @@ Es importante que el Dueño del Producto asista debido a dos variables esenciale
 Se adjunta el diagrama conceptual, realizado mediante la herramienta draw.io, en el que se concentran los puntos clave de la introducción, junto al manifiesto ágil.
 ![](https://github.com/lcs1001/GESPRO_TEORIA/blob/master/Introducci%C3%B3n%20y%20Manifiesto%20%C3%81gil.png)
 
+
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
 * ¿Cuál es la diferencia entre un test de aceptación y una prueba unitaria?
 * ¿Qué es el desarrollo de software ágil? 
