@@ -38,4 +38,6 @@ Se adjunta el diagrama conceptual, realizado mediante la herramienta draw.io, en
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 * [Los 12 principios detrás del Manifiesto Ágil](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/).
-        
+* [Manifiesto para el desarrollo software](https://www.agilealliance.org/agile101/the-agile-manifesto/)
+* [Glosario ágil](https://www.agilealliance.org/agile101/agile-glossary/)
+* [Cronología prácticas ágiles](https://www.agilealliance.org/agile101/practices-timeline/)
