@@ -1,4 +1,25 @@
 **Resumen de contenidos**
+> **Nuevo Manifiesto**:
+
+Hasta los 80, para desarrollar nuevos productos se usaba los ciclos de vida secuenciales y la división y especificación del trabajo.
+
+En los 80 se desarrolla la teoría de producción para proporcionar eficiencia calidad y repetibilidad. Algunas empresas logran mejores resultados aplicando este método, desafiando a la forma de desarrollo tradicional.
+
+Con la publicación del artículo “The New New Product Develop-ment Game” de Nonaka y Takeuchi, se marca el inicio de nueva forma de gestionar proyectos. Identifican nuevos entornos a los que denominan “campos de scrum” .
+
+Las principales diferencias con el desarrollo tradicional son: 
+* No se trabaja con departamentos especializados, sino con un único equipo. 
+* Solapamiento de las fases del desarrollo. 
+* No se parte de unos requisitos detallados sino de la visión del resultado. 
+* No se sigue un plan preelaborado.
+
+Características ambientales en las empresas que desarrollan los nuevos productos con modelos de gestión ágil son:
+* Incertidumbre.
+* Equipos auto-organizados.
+* Control sutil.
+* Difusión y transferencia del conocimiento
+
+> **Gestión de proyectos Ágil**
 
 **Glosario de términos** (8-15 términos)
 * **Ciclo de vida en cascada**: ciclo de vida en el que el proyecto se divide en fases que se ejecutan de forma secuencial.
