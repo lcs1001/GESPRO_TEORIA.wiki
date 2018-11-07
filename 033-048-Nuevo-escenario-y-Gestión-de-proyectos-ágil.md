@@ -27,7 +27,7 @@ La gestión ágil de proyectos es un enfoque iterativo para planificar y guiar l
 
 Los principales objetivos de la gestión ágil son: la reducción del tiempo de desarrollo de un determinado proyecto, la agilidad, la flexibilidad y la fiabilidad del proyecto completo.
 
-Esta gestión ágil se basa en los principios del manifiesto ágil, y se centra en el valor. Estos principios son dan importancia a las personas, los resultados o la colaboración con el cliente por encima de cosas como los procesos, las negociaciones o la documentación.
+Esta gestión ágil se basa en los principios del manifiesto ágil, y se centra en el valor. Estos principios dan importancia a las personas, los resultados o la colaboración con el cliente por encima de cosas como los procesos, las negociaciones o la documentación.
 
 
 **Glosario de términos** (8-15 términos)
