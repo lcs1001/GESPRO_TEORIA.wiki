@@ -55,3 +55,4 @@ Esta gestión ágil se basa en los principios del manifiesto ágil, y se centra 
 * ¿Qué significa que la gestión ágil de proyectos sea una gestión de adaptación?
 
 **Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)**
+[Adaptative Software Development](https://www.agilealliance.org/?s=Adaptative+Software+Development#q=~(infinite~false~filters~(postType~(~)~categories~(~))~searchTerm~'Adaptative*20Software*20Development~sort~false~sortDirection~'asc~page~1))
