@@ -59,3 +59,4 @@ Las características relevantes de la organización para facilitar la elección 
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 * [Cultura Organizativa](https://www.agilealliance.org/resources/sessions/agile-teams-self-organizing-collocated-and-distributed/)
+* [Coste de prototipado](https://www.agilealliance.org/?s=universalidad#q=~(infinite~false~filters~(postType~(~)~categories~(~))~searchTerm~'prototype*20cost~sort~false~sortDirection~'asc~page~1))
