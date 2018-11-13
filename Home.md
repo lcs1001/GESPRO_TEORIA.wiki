@@ -22,6 +22,6 @@ Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a compr
 
 Nuestras principales fuentes bibliográficas son:
 
-LIBRO: SCRUM Manager gestión de proyectos
-LIBRO: SCRUM y XP desde las trincheras
-Agile Alliance
+* LIBRO: SCRUM Manager gestión de proyectos
+* LIBRO: SCRUM y XP desde las trincheras
+* Agile Alliance
