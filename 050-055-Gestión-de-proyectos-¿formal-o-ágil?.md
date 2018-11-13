@@ -53,7 +53,9 @@ Las características relevantes de la organización para facilitar la elección 
 * ¿Cuáles son las denominaciones empleadas para la gestión de proyectos "clásica"?¿Y para la "ágil"?
   * **Gestión de proyectos clásica**: tradicional, predictiva, formal.
   * **Gestión de proyectos ágil**: adaptable.
-* ¿Cuáles son las premisas de la gestión de proyectos predictiva?
+* ¿Cuáles son las características de la gestión de proyectos predictiva?
+  * Universalidad.
+  * Carácter predictivo.
 * ¿Es una cuestión relevante la "rigidez del producto"? ¿Y el "coste de prototipado"?
 * ¿Para qué son adecuados los entornos de desarrollo basados en procesos? ¿Y los basados en personas?
 * ¿Cómo surge la gestión ágil?
