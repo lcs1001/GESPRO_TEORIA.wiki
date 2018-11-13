@@ -58,4 +58,4 @@ Las características relevantes de la organización para facilitar la elección 
 
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
-[Cultura Organizativa](https://www.agilealliance.org/resources/sessions/agile-teams-self-organizing-collocated-and-distributed/)
+* [Cultura Organizativa](https://www.agilealliance.org/resources/sessions/agile-teams-self-organizing-collocated-and-distributed/)
