@@ -58,6 +58,8 @@ Las características relevantes de la organización para facilitar la elección 
   * Carácter predictivo.
 * ¿Es una cuestión relevante la "rigidez del producto"? ¿Y el "coste de prototipado"?
 * ¿Para qué son adecuados los entornos de desarrollo basados en procesos? ¿Y los basados en personas?
+  * Los entornos de desarrollo basados en procesos son adecuados para modelos de gestión predictiva.
+  * Los entornos de desarrollo basados en las personas son adecuados para modelos de gestión ágil.
 * ¿Cómo surge la gestión ágil?
 
 
