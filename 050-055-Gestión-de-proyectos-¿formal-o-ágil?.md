@@ -52,6 +52,7 @@ Las características relevantes de la organización para facilitar la elección 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
 * ¿Cuáles son las denominaciones empleadas para la gestión de proyectos "clásica"?¿Y para la "ágil"?
 *  ¿Cuáles son las premisas de la gestión de proyectos predictiva?
+* ¿Es una cuestión relevante la "rigidez del producto"? ¿Y el "coste de prototipado"?
 
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
