@@ -32,9 +32,15 @@ Las características relevantes de la organización para facilitar la elección 
 * Entorno de desarrollo.
 
 ## Glosario de términos (8-15 términos)
+
+* **Universalidad**: Cualidad que se aplica a aquello que es válido para todos. Es una característica de la gestión de proyectos predictiva, que señala que los proyectos comparten patrones de ejecución, y son válidos para cualquier tipo de proyecto
+* **Carácter predictivo**: Es otra de las características fundamentales de la gestión de proyectos predictiva, con la que podemos descubrir las actividades de seguimiento y vigilancia que se realizan en un proyecto para que todo salga según lo planeado
+* **Prioridad de negocio**: La misión de la gestión adaptable es dar el mayor valor posible al producto, pero a su vez manteniendo el cumplimiento de los planes en todo momento. Cuanto mayor queramos que sea el valor total del producto, más difícil será mantener lo planeado.
 * **Nivel profesional**: si el objetivo del proyecto por ser el valor del producto se emplea un modelo de desarrollo ágil, son las personas las encargadas de proporcionarlo, y el equipo debe estar compuesto por personas con el mayor conocimiento y experiencia posible.
 * **Entorno de desarrollo**: si el entorno está basado en procesos es adecuado para modelos de gestión predictiva. Si esta basado en las personas es adecuado para modelos de gestión ágil.
 * **Cultura organizativa**: para el desarrollo de trabajo basado en el talento de las personas resultan inhibidores los ambientes laborales basados en el control, excesivamente normalizados y jerarquizados. 
+
+
 
 ## Diagrama conceptual
 ![¿Formal o Ágil?](https://github.com/lcs1001/GESPRO_TEORIA/blob/master/Formal_o_%C3%81gil.png )
