@@ -53,6 +53,8 @@ Las características relevantes de la organización para facilitar la elección 
 * ¿Cuáles son las denominaciones empleadas para la gestión de proyectos "clásica"?¿Y para la "ágil"?
 *  ¿Cuáles son las premisas de la gestión de proyectos predictiva?
 * ¿Es una cuestión relevante la "rigidez del producto"? ¿Y el "coste de prototipado"?
+* ¿Para qué son adecuados los entornos de desarrollo basados en procesos? ¿Y los basados en personas?
+* ¿Cómo surge la gestión ágil?
 
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
