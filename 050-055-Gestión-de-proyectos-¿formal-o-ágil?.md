@@ -57,13 +57,13 @@ Las características relevantes de la organización para facilitar la elección 
   * Universalidad.
   * Carácter predictivo.
 * ¿Es una cuestión relevante la "rigidez del producto"? ¿Y el "coste de prototipado"?
- * La **rigidez del producto** es una cuestión relevante para la gestión ágil, porque no es lo mismo modificar software, circuitos electrónicos, construcciones civiles, etc.
- * El **coste de prototipado** es otra cuestión relevante, y suele estar relacionado con la rigidez.
+  * La **rigidez del producto** es una cuestión relevante para la gestión ágil, porque no es lo mismo modificar software, circuitos electrónicos, construcciones civiles, etc.
+  * El **coste de prototipado** es otra cuestión relevante, y suele estar relacionado con la rigidez.
 * ¿Para qué son adecuados los entornos de desarrollo basados en procesos? ¿Y los basados en personas?
   * Los entornos de desarrollo basados en procesos son adecuados para modelos de gestión predictiva.
   * Los entornos de desarrollo basados en las personas son adecuados para modelos de gestión ágil.
 * ¿Cómo surge la gestión ágil?
-
+  * La gestión ágil surge al cuestionar la validez de las premisas de la gestión tradicional.
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 * [Cultura Organizativa](https://www.agilealliance.org/resources/sessions/agile-teams-self-organizing-collocated-and-distributed/)
