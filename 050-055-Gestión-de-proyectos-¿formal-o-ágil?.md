@@ -59,7 +59,7 @@ Las características relevantes de la organización para facilitar la elección 
 * ¿Es una cuestión relevante la "rigidez del producto"? ¿Y el "coste de prototipado"?
   * La **rigidez del producto** es una cuestión relevante para la gestión ágil, porque no es lo mismo modificar software, circuitos electrónicos, construcciones civiles, etc.
   * El **coste de prototipado** es otra cuestión relevante, y suele estar relacionado con la rigidez.
-* ¿Para qué son adecuados los entornos de desarrollo basados en procesos? ¿Y los basados en personas?
+* ¿Para qué son adecuados los entornos de desarrollo "basados en procesos"? ¿Y los "basados en personas"?
   * Los entornos de desarrollo basados en procesos son adecuados para modelos de gestión predictiva.
   * Los entornos de desarrollo basados en las personas son adecuados para modelos de gestión ágil.
 * ¿Cómo surge la gestión ágil?
