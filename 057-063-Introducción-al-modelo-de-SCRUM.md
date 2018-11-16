@@ -1,5 +1,37 @@
 ## Resumen de contenidos
 
+Scrum es una metodología ágil de desarrollo simple, pero, requiere mucho trabajo debido a que no se basa en un plan, sino en adaptarse continuamente a las circunstancias del proyecto. Se usó en las prácticas de trabajo a partir de los 80 y que, Nonaka y Takeuchi nombraron como  “Campos de Scrum”.
+
+El modelo Scrum, aplicado al desarrollo de software, emplea el principio ágil: a partir del concepto de la necesidad del cliente se construye el producto de forma incremental mediante iteraciones breves denominadas sprints.
+
+Las prácticas empleadas por Scrum para mantener un control ágil son:
+* Revisión de las iteraciones, se realiza al acabar cada sprint (indica su duración).
+* Desarrollo incremental, al final de cada iteración se dispone de una parte de producto operativa (podemos evaluarla).
+* Desarrollo evolutivo, se considera a la inestabilidad como una premisa, adoptándose técnicas para permitir la evolución sin degradar la calidad de la arquitectura que también evoluciona durante el desarrollo. Se genera el diseño y la arquitectura final de forma evolutiva.
+* Auto-organización del equipo.
+* Colaboración
+
+Las partes que conforman el desarrollo Scrum son:
+* Reuniones:
+  * Planificación del sprint
+  * Seguimiento del sprint
+
+* Elementos:
+  	* Pila del producto o product backlog: lista de requisitos de usuario que a partir de la visión inicial del producto crece y evoluciona durante el desarrollo. 
+
+  * Pila del sprint o sprint backlog: lista de los trabajos que debe realizar el equipo durante el sprint para generar el incremento previsto.
+  * Incremento(resultado de cada sprint)
+* Roles:
+  * Comprometidos,con relación directa (cerdos): Propietario del producto, el equipo y Scrum Manager
+  * Implicados, con relación indirecta (gallinas):Otros(dirección general…)
+
+Los valores que hacen posible a las prácticas de Scrum crear "campos de Scrum" son:
+* Autonomía (empowerment) del equipo.
+* Respeto en el equipo.
+* Responsabilidad y auto-disciplina.
+* Foco en el valor para el cliente y el desarrollo de los comprometido.
+* Información transparencia y visibilidad del desarrollo del proyecto.
+
 ## Glosario de términos (8-15 términos)
 
 * **Método ágil**: es un modo de desarrollo adaptable, antes que predictivo. Orientado a las personas, más que a los procesos. Emplea el modelo de construcción incremental basado en iteraciones y revisiones.
