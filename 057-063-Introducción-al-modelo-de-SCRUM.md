@@ -30,6 +30,9 @@
   3. Cosas que puede necesitar o impedimentos
 que deben suprimirse para realizar el
 trabajo.
+* ¿Quién está en el grupo de "comprometidos"?¿Y en "implicados"?
+  * En **comprometidos** está el propietario del producto y el equipo.
+  * En **implicados** están otros interesados (Dirección general, Dirección comercial, Marketing Usuarios, etc).
 * ¿Cuáles son los valores que hacen posible a las prácticas de Scrum crear "campos de Scrum"?
   * Autonomía (empowerment) del equipo.
   * Respeto en el equipo.
