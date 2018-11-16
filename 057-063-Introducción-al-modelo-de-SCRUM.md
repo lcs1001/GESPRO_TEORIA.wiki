@@ -24,7 +24,7 @@
   * Desarrollo evolutivo.
   * Auto-organización del equipo.
   * Colaboración.
-* ¿Qué cuestiones se deben tratar en el seguimiento del sprint?
+* ¿Qué cuestiones debe tratar cada miembro del equipo en el seguimiento del sprint?
   1. El trabajo que realizó el día anterior.
   2. El que tiene previsto realizar.
   3. Cosas que puede necesitar o impedimentos
