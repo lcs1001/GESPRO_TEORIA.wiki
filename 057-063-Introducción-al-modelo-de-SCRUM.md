@@ -25,6 +25,12 @@
   * Desarrollo evolutivo.
   * Auto-organización del equipo.
   * Colaboración.
+* ¿Cuáles son los valores que hacen posible a las prácticas de Scrum crear "campos de Scrum"?
+  * Autonomía (empowerment) del equipo.
+  * Respeto en el equipo.
+  * Responsabilidad y auto-disciplina.
+  * Foco en la tarea.
+  * Información transparencia y visibilidad.
 
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
