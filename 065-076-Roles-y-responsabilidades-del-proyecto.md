@@ -63,7 +63,9 @@ La visión cerrada de Scrum establece:
 * 	Auto-organización => Equipo
 
 ## Glosario de términos (8-15 términos)
-
+* **Team leader:** es el responsable del funcionamiento de Scrum en el proyecto, cubriendo  los aspectos siguientes que la organización necesite según el conocimiento, experiencia con el modelo… o aquellos que no cubra con otras personas con la formación e idoneidad adecuada.
+* **Organizaciones:** las organizaciones son realidades sistémicas, inter-relacionadas.
+* **Equipo:** conjunto de personas que realizan un trabajo, con una asignación específica de tareas, responsabilidades y siguiendo un proceso o pautas de ejecución. 
 ## Diagrama conceptual
 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
