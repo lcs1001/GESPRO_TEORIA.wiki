@@ -41,8 +41,6 @@ Los valores que hacen posible a las prácticas de Scrum crear "campos de Scrum" 
 * **Desarrollo evolutivo**: En el modelo de gestión ágil siempre se ha intentado predecir los distintos elementos de un producto tanto en las fases iniciales como al final. Por ello, se adoptan técnicas de trabajo para permitir la evolución sin degradar la calidad de la arquitectura, que también evoluciona durante el desarrollo.
 * **Auto-organización**: A la hora de realizar un proyecto son innumerables los factores impredecibles que nos podemos enfrontar, por lo que la gestión predictiva confía su resolución al gestor de proyectos que se basa en la auto-organización, mucho margen para tomar las decisiones oportunas.
 
-
-
 ## Diagrama conceptual
 ![¿Formal o Ágil?](https://github.com/lcs1001/GESPRO_TEORIA/blob/master/Copy%20of%20Untitled%20Diagram%202018-11-15-12-0-42.png )
 
