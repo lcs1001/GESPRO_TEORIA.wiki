@@ -66,6 +66,11 @@ La visión cerrada de Scrum establece:
 * **Team leader:** es el responsable del funcionamiento de Scrum en el proyecto, cubriendo  los aspectos siguientes que la organización necesite según el conocimiento, experiencia con el modelo… o aquellos que no cubra con otras personas con la formación e idoneidad adecuada.
 * **Organizaciones:** las organizaciones son realidades sistémicas, inter-relacionadas.
 * **Equipo:** conjunto de personas que realizan un trabajo, con una asignación específica de tareas, responsabilidades y siguiendo un proceso o pautas de ejecución. 
+* **Responsabilidades de procesos:** Estas responsabilidades engloban la configuración de Scrum, la coherencia del modelo que se está realizando y los medios y formación para ayudar al proyecto.
+* **Calidad:** Se relaciona con la garantía de que Scrum se esté realizando de forma correcta y los diferentes roles estén bien gestionados.
+* **Propietario del producto:** Es la persona que toma las decisiones del cliente. Normalmente se atribuye a un rol de propietario o manager del producto. Para ejercer este rol es necesario conocer el entorno de negocio y sus objetivos, así como Scrum, para realizar con solvencia las diferentes tareas.
+
+
 ## Diagrama conceptual
 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
