@@ -61,7 +61,6 @@ Esta gestión ágil se basa en los principios del manifiesto ágil, y se centra 
   * Difusión y transferencia del conocimiento.
 * **¿Cuál es el objetivo de la gestión predictiva?**
   * Ejecutar el trabajo planificado (y conocido de antemano) en el plazo planificado y por el coste previsto.
-* **¿Qué significa que la gestión ágil de proyectos sea una gestión de adaptación?**
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 
