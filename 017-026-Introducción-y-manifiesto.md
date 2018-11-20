@@ -41,6 +41,7 @@ El link directo a draw.io
 La producción basada en procesos esta basado en la escalabilidad, la repetibilidad de resultados, la mejora continua y un know-how.
 * **¿Qué es el desarrollo de software ágil?**
 * **¿Para qué nos sirve cuestionarnos todo lo conocido?**
+  * Nos sirve para evolucionar en el conocimiento.
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
 * [Los 12 principios detrás del Manifiesto Ágil](https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/).
