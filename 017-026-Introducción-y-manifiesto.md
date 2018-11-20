@@ -36,7 +36,8 @@ El link directo a draw.io
 
 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
-* ¿Cuál es la diferencia entre la gestión de proyectos predictiva y la basada en procesos?
+* **¿Cuál es la diferencia entre la gestión de proyectos predictiva y la basada en procesos?**La gestión de proyectos predictiva están ya definidos los objetivos que la gestión de proyectos debe cumplir como que se debe ejecutar en el tiempo de planificación o no se debe desbordar el presupuesto estimado o satisfacer las necesidades del cliente.
+La producción basada en procesos esta basado en la escalabilidad, la repetibilidad de resultados, la mejora continua y un know-how.
 * ¿Qué es el desarrollo de software ágil?
 * ¿Para qué nos sirve cuestionarnos todo lo conocido?
 
