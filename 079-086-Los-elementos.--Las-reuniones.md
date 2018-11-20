@@ -25,6 +25,11 @@ Se puede considerar la realización de reuniones retrospectivas al final de cada
 
 ## Glosario de términos (8-15 términos)
 
+* **Planificación del sprint:** Consiste en una reunión en la que se toman como base las prioridades y necesidades de negocio del cliente, y se determinan las diferentes funcionalidades que se incorporarán al producto en el siguiente sprint.
+* **Pizarra de trabajo:** Sirve para trabajar y manipular elementos físicos en el transcurso de una reunión para mejorar la forma de trabajo. Resulta más útil en las reuniones que las herramientas de formato digital. 
+* **Funciones del Scrum Manager:** La principal función del Scrum Manager dentro de una reunión es la de moderar a los diferentes participantes para conseguir un buen desarrollo de la propia reunión, sin profundizar demasiado en ciertos trabajos o arquitecturas del sprint.
+
+
 ## Diagrama conceptual
 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
