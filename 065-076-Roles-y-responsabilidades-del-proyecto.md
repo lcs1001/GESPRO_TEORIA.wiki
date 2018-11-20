@@ -90,4 +90,10 @@ La visión cerrada de Scrum establece:
     * Producto.
     * Auto-organización.
     * Tecnología ágil.
+* ¿Qué es necesario para ejercer el rol de "propietario del producto"?
+  * Conocer el entorno del cliente, las necesidades y el objetivo que se persigue.
+  * Tener atribuciones suficientes para tomar las decisiones necesarias durante el proyecto.
+  * Conocer Scrum.
+  * Recibir y analizar de forma continua retroinformación del negocio y del proyecto.
+  * Es recomendable conocer y haber trabajado previamente con el mismo equipo.
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
