@@ -69,7 +69,9 @@ La visión cerrada de Scrum establece:
 * **Responsabilidades de procesos:** Estas responsabilidades engloban la configuración de Scrum, la coherencia del modelo que se está realizando y los medios y formación para ayudar al proyecto.
 * **Calidad:** Se relaciona con la garantía de que Scrum se esté realizando de forma correcta y los diferentes roles estén bien gestionados.
 * **Propietario del producto:** Es la persona que toma las decisiones del cliente. Normalmente se atribuye a un rol de propietario o manager del producto. Para ejercer este rol es necesario conocer el entorno de negocio y sus objetivos, así como Scrum, para realizar con solvencia las diferentes tareas.
-
+* **Incremento:** El incremento es la parte de producto producida en un sprint, que ya esta terminado, operativo y listo para ser entregado al cliente.
+* **Pila del Sprint:** Es una lista que descompone las funcionalidades de la pila del producto en las tareas necesarias para la construccion de un incremento.
+* **Pila del producto:** Lista de funcionalidades, mejoras, tecnologia y correcion de errores que deben incorporarse al producto a traves de su desarrollo. Representa todo aquello que esperan los interesados.
 
 ## Diagrama conceptual
 ![Roles y responsabilidades](https://github.com/lcs1001/GESPRO_TEORIA/blob/master/Roles%20y%20Responsabilidades.png)
