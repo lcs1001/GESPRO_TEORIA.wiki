@@ -49,9 +49,18 @@ Esta gestión ágil se basa en los principios del manifiesto ágil, y se centra 
 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
 * **¿Cuáles son las características del nuevo escenario de los años 80?**
+  * Ciclo de vida secuencial.
+  * División y especialización del trabajo.
 * **¿Cuál es la diferencia entre el concepto de "fase" y el concepto de "actividad"?**
+  * Requisitos, análisis, diseño, desarrollo no son fases ejecutadas en un orden determinado. Son actividades que se pueden realizar en cualquier momento, de forma simultánea; “a demanda” cuando las necesita el equipo.
 * **¿Cuáles son las 4 características del "campo" de scrum?**
+  * Incertidumbre consustancial al entorno y la
+  * cultura de la organización.
+  * Equipos auto-organizados.
+  * Control sutil.
+  * Difusión y transferencia del conocimiento.
 * **¿Cuál es el objetivo de la gestión predictiva?**
+  * Ejecutar el trabajo planificado (y conocido de antemano) en el plazo planificado y por el coste previsto.
 * **¿Qué significa que la gestión ágil de proyectos sea una gestión de adaptación?**
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
