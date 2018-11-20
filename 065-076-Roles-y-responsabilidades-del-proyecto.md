@@ -109,5 +109,9 @@ La visión cerrada de Scrum establece:
   * Pila del producto (Product Backlog).
   * Pila del sprint (Sprint Backlog).
   * Incremento.
+* ¿Cuáles son las opciones de formato y soporte de la Pila del Sprint?
+  * Hoja de cálculo.
+  * Pizarra física o pared.
+  * Herramienta colaborativa o de gestión de proyectos.
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
