@@ -63,7 +63,7 @@ La visión cerrada de Scrum establece:
 * 	Auto-organización => Equipo
 
 ## Glosario de términos (8-15 términos)
-* **Team leader:** es el responsable del funcionamiento de Scrum en el proyecto, cubriendo  los aspectos siguientes que la organización necesite según el conocimiento, experiencia con el modelo… o aquellos que no cubra con otras personas con la formación e idoneidad adecuada.
+* **Team leader:** es el responsable del funcionamiento de Scrum en el proyecto, cubriendo  los aspectos que la organización necesite según el conocimiento, experiencia con el modelo… o aquellos que no cubra con otras personas con la formación e idoneidad adecuada.
 * **Organizaciones:** las organizaciones son realidades sistémicas, inter-relacionadas.
 * **Equipo:** conjunto de personas que realizan un trabajo, con una asignación específica de tareas, responsabilidades y siguiendo un proceso o pautas de ejecución. 
 * **Responsabilidades de procesos:** Estas responsabilidades engloban la configuración de Scrum, la coherencia del modelo que se está realizando y los medios y formación para ayudar al proyecto.
@@ -96,6 +96,15 @@ La visión cerrada de Scrum establece:
   * Conocer Scrum.
   * Recibir y analizar de forma continua retroinformación del negocio y del proyecto.
   * Es recomendable conocer y haber trabajado previamente con el mismo equipo.
+* ¿Qué aspectos cubre el Team Leader?
+  * Asesoría y formación al Propietario del producto.
+  * Asesoría y formación al equipo.
+  * Revisión y validación de la pila del producto.
+  * Moderación de las reuniones.
+  * Resolución de impedimentos que en el sprint pueden entorpecer la ejecución de las tareas.
+  * Gestión de la “dinámica de grupo” en el equipo.
+  * Respeto de la organización y los implicados, con las pautas de tiempos y formas de Scrum.
+  * Configuración, diseño y mejora continua de las prácticas de Scrum en la organización.
 * ¿Cuáles son los elementos centrales de ciclo ágil Scrum?
   * Pila del producto (Product Backlog).
   * Pila del sprint (Sprint Backlog).
