@@ -96,7 +96,7 @@ La visión cerrada de Scrum establece:
   * Conocer Scrum.
   * Recibir y analizar de forma continua retroinformación del negocio y del proyecto.
   * Es recomendable conocer y haber trabajado previamente con el mismo equipo.
-* ¿Qué aspectos cubre el Team Leader?
+* ¿Cuáles son los aspectos que cubre el Team Leader?
   * Asesoría y formación al Propietario del producto.
   * Asesoría y formación al equipo.
   * Revisión y validación de la pila del producto.
