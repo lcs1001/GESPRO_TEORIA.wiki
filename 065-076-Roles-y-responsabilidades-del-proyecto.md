@@ -96,4 +96,9 @@ La visión cerrada de Scrum establece:
   * Conocer Scrum.
   * Recibir y analizar de forma continua retroinformación del negocio y del proyecto.
   * Es recomendable conocer y haber trabajado previamente con el mismo equipo.
+* ¿Cuáles son los elementos centrales de ciclo ágil Scrum?
+  * Pila del producto (Product Backlog).
+  * Pila del sprint (Sprint Backlog).
+  * Incremento.
+
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
