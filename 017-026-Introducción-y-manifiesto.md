@@ -40,6 +40,7 @@ El link directo a draw.io
   * La gestión de proyectos predictiva están ya definidos los objetivos que la gestión de proyectos debe cumplir como que se debe ejecutar en el tiempo de planificación o no se debe desbordar el presupuesto estimado o satisfacer las necesidades del cliente.
 La producción basada en procesos esta basado en la escalabilidad, la repetibilidad de resultados, la mejora continua y un know-how.
 * **¿Qué es el desarrollo de software ágil?**
+  * Es una actividad compleja y reciente, que ha generado su conocimiento en un periodo muy breve, en comparación con otras  actividades profesionales.
 * **¿Para qué nos sirve cuestionarnos todo lo conocido?**
   * Nos sirve para evolucionar en el conocimiento.
 
