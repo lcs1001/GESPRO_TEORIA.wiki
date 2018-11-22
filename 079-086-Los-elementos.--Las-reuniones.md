@@ -29,7 +29,7 @@ Se puede considerar la realización de reuniones retrospectivas al final de cada
 * **Pizarra de trabajo:** Sirve para trabajar y manipular elementos físicos en el transcurso de una reunión para mejorar la forma de trabajo. Resulta más útil en las reuniones que las herramientas de formato digital. 
 * **Funciones del Scrum Manager:** La principal función del Scrum Manager dentro de una reunión es la de moderar a los diferentes participantes para conseguir un buen desarrollo de la propia reunión, sin profundizar demasiado en ciertos trabajos o arquitecturas del sprint.
 * **Seguimiento del sprint:** reunión diaria breve, en la que cada miembro del equipo dice las tareas en las que trabaja, si se ha encontrado o piensa que se va a ha encontrar con algún impedimento y actualiza sobre la pila del sprint.
-* Revisión del sprint: reunión realizada al final del sprint en la que, el equipo presenta al propietario del producto, clientes, usuarios, gestores...el incremento construido en el sprint.
+* **Revisión del sprint:** reunión realizada al final del sprint en la que, el equipo presenta al propietario del producto, clientes, usuarios, gestores...el incremento construido en el sprint.
 
 ## Diagrama conceptual
 
