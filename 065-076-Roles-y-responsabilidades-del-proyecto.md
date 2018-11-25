@@ -115,3 +115,4 @@ La visión cerrada de Scrum establece:
   * Herramienta colaborativa o de gestión de proyectos.
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
+* [Roles en un proyecto](https://www.agilealliance.org/resources/experience-reports/multiple-roles-scrum-master-as-a-team-member/)
