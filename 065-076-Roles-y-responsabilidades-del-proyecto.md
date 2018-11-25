@@ -2,19 +2,19 @@
 
 Las responsabilidades generales de Scrum Management se clasifican en tres niveles:
 
-**De management**
+**De management:**
 
 * 	Equilibrio sistémico de la organización
 * 	Coherencia del modelo
 * 	Medios y formación
 
-**De procesos**
+**De procesos:**
 
 * 	Configuración de Scrum
 * 	Mejora continua
 * 	Garantía de funcionamiento de Scrum en cada proyecto
 
-**De producción**
+**De producción:**
 
 * 	Producto
 * 	Auto-organización
