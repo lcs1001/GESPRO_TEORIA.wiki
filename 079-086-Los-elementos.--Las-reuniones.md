@@ -39,5 +39,5 @@ Se puede considerar la realización de reuniones retrospectivas al final de cada
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
-* [Simplemente decirle a los equipos que se autoorganicen no funciona](https://www.agilealliance.org/just-telling-teams-to-self-organize-doesnt-work/)
-* [Altas de reuniones](https://www.agilealliance.org/agilealliancebrazil/atasreunioes/)
+* [Simplemente decirle a los equipos que se autoorganicen no funciona.](https://www.agilealliance.org/just-telling-teams-to-self-organize-doesnt-work/)
+* [Altas de reuniones.](https://www.agilealliance.org/agilealliancebrazil/atasreunioes/)
