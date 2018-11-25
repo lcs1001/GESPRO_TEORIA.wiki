@@ -14,13 +14,11 @@ Las responsabilidades generales de Scrum Management se clasifican en tres nivele
 * 	Mejora continua
 * 	Garantía de funcionamiento de Scrum en cada proyecto
 
-
 **De producción**
 
 * 	Producto
 * 	Auto-organización
 * 	Tecnología ágil
-
 
 En las implantaciones rígidas de scrum se asignan a roles fijos denominados “cerdos”:
 
@@ -40,7 +38,6 @@ Una asignación habitual de las responsabilidades de proyecto suele ser sobre lo
 * 	Garantía de funcionamiento de Scrum => Calidad o procesos
 * 	Garantía de gestión de producto => Product manager
 * 	Auto-organización y tecnología ágil = Equipo
-
 
 La visión cerrada de Scrum establece:
 * 	Garantía de funcionamiento de Scrum => rol
@@ -102,4 +99,5 @@ La visión cerrada de Scrum establece:
   * Herramienta colaborativa o de gestión de proyectos.
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
-* [Roles en un proyecto](https://www.agilealliance.org/resources/experience-reports/multiple-roles-scrum-master-as-a-team-member/)
+* [Roles en un proyecto.](https://www.agilealliance.org/resources/experience-reports/multiple-roles-scrum-master-as-a-team-member/)
+* [Juego de roles para testers.](https://www.agilealliance.org/resources/sessions/role-playing-for-testers-expand-your-testing-with-personas-and-roles/)
