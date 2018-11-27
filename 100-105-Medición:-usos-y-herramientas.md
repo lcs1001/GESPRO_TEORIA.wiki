@@ -30,6 +30,8 @@ Hay dos variantes:
 
 ## Glosario de términos (8-15 términos)
 * **Gráfico de producto:** es una herramienta de planificación y seguimiento del propietario del producto que muestra en el gráfico, el plan general de desarrollo del producto y la traza de su evolución.
+* **Estimación de póquer:** es una práctica ágil, útil para conducir las reuniones en las que se estima el esfuerzo y la duración de tareas.
+* **Gráfico de avance:** es una herramienta ágil que monitoriza el ritmo de trabajo(normalmente de un sprint).
 ## Diagrama conceptual
 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
