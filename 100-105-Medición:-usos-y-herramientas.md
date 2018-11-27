@@ -29,7 +29,7 @@ Hay dos variantes:
 
 
 ## Glosario de términos (8-15 términos)
-
+* **Gráfico de producto:** es una herramienta de planificación y seguimiento del propietario del producto que muestra en el gráfico, el plan general de desarrollo del producto y la traza de su evolución.
 ## Diagrama conceptual
 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
