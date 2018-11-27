@@ -44,7 +44,7 @@ Velocidad y eficiencia son similares, se usa velocidad cuando las mediciones se 
 ## Glosario de términos (8-15 términos)
 * **Información:** es la materia prima de la toma de decisiones, y la que puede ser objetivamente cuantificada proporciona criterios objetivos de gestión y seguimiento.
 * **Cuestión clave:** la cuestión clave para la incorporación de indicadores en la gestión de proyectos es el valor aportado y valor por omitirla.
-
+* **Indicador RR.HH.:** determina la eficiencia en los procesos de selección personal midiendo el coste de cada proceso de selección y lo divide por el número de puestos cubiertos.
 ## Diagrama conceptual
 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
