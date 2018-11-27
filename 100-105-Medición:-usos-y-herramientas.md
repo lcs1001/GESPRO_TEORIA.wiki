@@ -32,6 +32,10 @@ Hay dos variantes:
 * **Gráfico de producto:** es una herramienta de planificación y seguimiento del propietario del producto que muestra en el gráfico, el plan general de desarrollo del producto y la traza de su evolución.
 * **Estimación de póquer:** es una práctica ágil, útil para conducir las reuniones en las que se estima el esfuerzo y la duración de tareas.
 * **Gráfico de avance:** es una herramienta ágil que monitoriza el ritmo de trabajo(normalmente de un sprint).
+* **Herramienta de planificación:** Elemento que marca la organización de un proyecto dentro de una empresa, y que usan sus integrantes para organizar el trabajo pendiente.
+* **Estimación inicial:** Evaluación del trabajo necesario al principio de un proyecto que van a ser necesarios para continuar con la ejecución prevista del mismo.
+* **Sprint sub-estimado:** Se produce cuando la estimación que realizó el equipo en la reunión de inicio del sprint es inferior al esfuerzo real que están requiriendo las tareas.
+
 ## Diagrama conceptual
 
 ## Preguntas de comprensión (1-5 preguntas de texto abierto)
