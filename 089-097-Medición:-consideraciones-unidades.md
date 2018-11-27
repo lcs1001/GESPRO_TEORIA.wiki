@@ -42,6 +42,7 @@ Velocidad y eficiencia son similares, se usa velocidad cuando las mediciones se 
 
 
 ## Glosario de términos (8-15 términos)
+* **Información:** es la materia prima de la toma de decisiones, y la que puede ser objetivamente cuantificada proporciona criterios objetivos de gestión y seguimiento.
 
 ## Diagrama conceptual
 
