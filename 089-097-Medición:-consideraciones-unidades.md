@@ -66,8 +66,7 @@ Velocidad y eficiencia son similares, se usa velocidad cuando las mediciones se 
   * ¿El indicador es apropiado para el fin que se debe conseguir?
   * ¿Lo que vamos a medir es un indicador válido de lo que queremos conocer?
 * **¿Cuál es la cuestión clave para la incorporación de indicadores en la gestión de proyectos?** 
-
-![] (https://github.com/lcs1001/GESPRO_TEORIA/blob/master/Cuesti%C3%B3n%20clave.PNG)
+  * ![Cuestión clave](https://github.com/lcs1001/GESPRO_TEORIA/blob/master/Cuesti%C3%B3n%20clave.PNG)
 * **¿Qué hace el indicador RR.HH.?**
   * Determina la eficiencia en los procesos de selección de personal.
   * Mide el coste de cada proceso de selección (anuncios, selección de currículos, entrevistas…) y lo divide por el número de puestos 
