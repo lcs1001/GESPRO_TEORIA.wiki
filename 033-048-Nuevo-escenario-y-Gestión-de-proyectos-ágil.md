@@ -40,6 +40,10 @@ Esta gestión ágil se basa en los principios del manifiesto ágil, y se centra 
 * **Concepto**: Fase donde se crea la visón del producto y se determina el equipo que lo va a llevar a cabo.
 * **Adaptative Software Development**: es el modelo de implementación de patrones ágiles para desarrollo de sofware, encargado de materializar las fases de la geston ágil.
 * **Agilidad**: capacidad para producir partes completas del producto en periodos breves de tiempo.
+* **Modelos de Gestión Ágil**: Forma particular de implementación de los principios de Agilidad en equipos de trabajos.
+* **Agile Unified Process**: versión simplificada de RUP implementada por Scott Amber que divide el ciclo del desarrollo en 4 fases (Inicio, Elaboración, Construcción y Transición).
+* **SCRUM**: Método de desarrollo ágil, iterativo e incremental para desarrollar y mantener equipos de SW desarrollado por Jeff Sutherland en 1993 y presentado formalmente junto con Ken Schwaber en OOPSLA en 1996.
+
 
 
 ## Diagrama conceptual
