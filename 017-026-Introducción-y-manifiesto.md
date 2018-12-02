@@ -25,6 +25,10 @@ Scrum Manager reconsidera el triángulo clásico de los factores de producción,
 * **Proceso de trabajo**: procedimiento de trabajo que contiene la mayor parte del conocimiento necesario para obtener el resultado (conocimiento explícito).
 * **Rutina de trabajo**: procedimiento de trabajo en que las personas son las poseedoras del conocimiento clave para obtener el resultado (conocimiento tácito).
 * **Scrum Manager**: modelo general de gestión de entornos de producción basados en rutinas, es decir, aquellos en los que es más relevante el conocimiento tácito de las personas, que el explícito.
+* **Personas**: Vértice del Scrum Manager que se divide en 2 factores (trabajo y conocimiento), cada uno de los cuales es determinante ya sea en gestión o en la propia producción.
+* **Criterio de Trabajo**: parte en la que se define que cosas se deben hacer para conseguir los mejores resultados
+* **Flexibilidad del Scrum Manager**: característica fundamental del modelo que define en el modelo que la adaptación debe ser del modelo a la empresa y no de la empresa al modelo que ofrece Scrum Manager.
+
 
 
 ## Diagrama conceptual
