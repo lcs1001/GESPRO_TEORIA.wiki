@@ -43,6 +43,10 @@ Los valores que hacen posible a las prácticas de Scrum crear "campos de Scrum" 
 * **Colaboracion**: Colaboracion del equipo para facilitar las practicas y el entorno de trabajo agil.
 * **Sprint**: El sprint es el núcleo central que proporciona la base de desarrollo iterativo e incremental.
 * **Incremento**: Resultado de cada sprint.
+* **Valores en el control de evaluación**: Son las partes que dan sentido al desarrollo ágil (Delegación de atribuciones, respeto entre los integrantes, responsabilidad y autodisciplina…)
+* **Roles**: Clasificación en dos grupos de las personas que tienen implicación en el proyecto (comprometidos o implicados).
+* **Pila del Sprint**: O sprint backlog es la lista de pasos que debe seguir un equipo para generar el incremento previsto.
+
 
 ## Diagrama conceptual
 ![¿Formal o Ágil?](https://github.com/lcs1001/GESPRO_TEORIA/blob/master/Copy%20of%20Untitled%20Diagram%202018-11-15-12-0-42.png )
