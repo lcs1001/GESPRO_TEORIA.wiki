@@ -42,6 +42,10 @@ Las características relevantes de la organización para facilitar la elección 
 * **Estabilidad de los requisitos**: capacidad para definir los requisitos necesarios para el proyecto sin que estos cambien durante el desarrollo de este. 
 * **Rigidez del producto**: capacidad de modificar el producto. 
 * **Coste del prototipado**: Crear prototipo del producto para generar ideas y posibilidades que sobre el concepto inicial y el papel no llegan a concebirse. 
+* **Tamaño de Sistema**: Los grandes proyectos requieren arquitecturas complejas e incluso distantes , por ello se proveerán prácticas ágiles que implementan estructuras en forma de célula de hasta 6 personas.
+* **Criticidad del Sistema**: Es el estudio de el impacto que tiene un fallo en el sistema y los daños derivados de este daño, ya sea medioambientales, a personas, económicos o simplemente no cumplir la función que tiene el sistema, así como los posibles fallos en cascada por el fallo de un componente que sea base de otros.
+* **Cultura Organizativa**: No es un aspecto demasiado relevante , sin embargo, los ambientes extremadamente jerarquizados en la organización pueden ser un limitador en el desarrollo del trabajo.
+
 
 
 ## Diagrama conceptual
