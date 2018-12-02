@@ -48,6 +48,9 @@ Velocidad y eficiencia son similares, se usa velocidad cuando las mediciones se 
 * **Velocidad:** Es la magnitud que viene determinada por la cantidad de trabajo realizada en un periodo de tiempo
 * **Flexibilidad:** Capacidad para adaptar la forma y el curso del desarrollo a las características del proyecto, y a la evolución de los requisitos.
 * **Eficiencia:** Mide el coste de casa proceso de selección y lo divide por el número de puestos cubiertos. Es el apartado más importante de la organización XYZ para crear un sistema de calidad y una mejora integral para toda la empresa
+* **Trabajo realizado**: Aunque medir el trabajo ya realizado no es una métrica ágil , es una practica sencilla , basta con calcular las horas invertidas en el desarrollo y evolución de lo ya hecho.
+* **Trabajo a realizar**: Midiendo el trabajo que tenemos pendiente podemos estimar mejor el esfuerzo que necesitaremos, así como el futuro avance del proyecto en general.
+* **Tiempo Ideal**: Estimación del tiempo de trabajo a dedicar habiendo tenido todo en condiciones óptimas durante el proceso.
 
 
 
