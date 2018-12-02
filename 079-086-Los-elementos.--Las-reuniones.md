@@ -30,6 +30,10 @@ Se puede considerar la realización de reuniones retrospectivas al final de cada
 * **Pila del producto:** La pila del producto es la lista ordenada de todo aquello que el propietario de producto cree que necesita el producto, y el inventario de funcionalidades, mejoras, tecnología y corrección de errores que deben incorporarse al producto a través de los sucesivos sprints.
 * **Seguimiento del sprint:** reunión diaria breve, en la que cada miembro del equipo dice las tareas en las que trabaja, si se ha encontrado o piensa que se va a ha encontrar con algún impedimento y actualiza sobre la pila del sprint.
 * **Revisión del sprint:** reunión realizada al final del sprint en la que, el equipo presenta al propietario del producto, clientes, usuarios, gestores...el incremento construido en el sprint.
+* **Formato de la reunión**: Reunión de tipo informal breve en la que se mostrarán los incrementos trabajados sobre el entorno del cliente, no se debe invertir mas de una hora en su preparación ni se deben utilizar recursos visuales para la presentación como PowerPoint o similares.
+* **Resultados de la revisión del Sprint**:Se divide en 3 partes: feedback para el scrum sobre como se ha gestionado el trabajo y su evolución, feedback para el propietario a través de un hito de seguimiento y por ultimo la convocatoria de la próxima reunión.
+* **Entradas**:Pila del Sprint y gráfico “burn-down” actualizados con la evolución desde la reunión anterior 
+
 
 ## Diagrama conceptual
 
