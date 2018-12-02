@@ -56,6 +56,10 @@ La visión cerrada de Scrum establece:
 * **Incremento:** El incremento es la parte de producto producida en un sprint, que ya esta terminado, operativo y listo para ser entregado al cliente.
 * **Pila del Sprint:** Es una lista que descompone las funcionalidades de la pila del producto en las tareas necesarias para la construccion de un incremento.
 * **Pila del producto:** Lista de funcionalidades, mejoras, tecnologia y correcion de errores que deben incorporarse al producto a traves de su desarrollo. Representa todo aquello que esperan los interesados.
+* **Requisitos del sistema**:Son parte del proceso de adquisición , es responsabilidad del cliente definir cual es el problema y definir que funcionalidades deberían dar la solución.
+* **Formato y soporte en la pila del Sprint**: Adecuando al caso especifico de cada proyecto son: hojas de cálculo, pizarras o herramientas colaborativas para la correcta gestión de proyectos.
+* **Requisitos del Cliente**: Representa todo lo que espera el cliente propio o cualquiera que pueda estar interesado en el proyecto que se está trabajando otro nombre que se le puede dar es la” Pila del Producto”
+
 
 ## Diagrama conceptual
 ![Roles y responsabilidades](https://github.com/lcs1001/GESPRO_TEORIA/blob/master/Roles%20y%20Responsabilidades.png)
