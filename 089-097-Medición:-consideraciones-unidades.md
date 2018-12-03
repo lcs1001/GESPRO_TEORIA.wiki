@@ -76,3 +76,4 @@ Velocidad y eficiencia son similares, se usa velocidad cuando las mediciones se 
  cubiertos.
 
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
+* [Velocidad.](https://www.agilealliance.org/glossary/velocity/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'velocity))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
