@@ -51,7 +51,9 @@ Velocidad y eficiencia son similares, se usa velocidad cuando las mediciones se 
 * **Trabajo realizado**: Aunque medir el trabajo ya realizado no es una métrica ágil , es una practica sencilla , basta con calcular las horas invertidas en el desarrollo y evolución de lo ya hecho.
 * **Trabajo a realizar**: Midiendo el trabajo que tenemos pendiente podemos estimar mejor el esfuerzo que necesitaremos, así como el futuro avance del proyecto en general.
 * **Tiempo Ideal**: Estimación del tiempo de trabajo a dedicar teniendo todo en condiciones óptimas durante todo el desarrollo.
-
+* **Tiempo real**: El tiempo total de trabajo, equivale a la jornada laboral
+* **Unidades de trabajo**: Cada organización, según sus circunstancias y su criterio institucionaliza su métrica de trabajo definiendo el nombre y las unidades.
+* **Tiempo**: En el caso de Scrum, la unidad de tiempo para cada incremento de producto es el Sprint. 
 
 
 ## Diagrama conceptual
