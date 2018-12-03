@@ -57,3 +57,5 @@ Hay dos variantes:
   * **Natural**: los participantes pueden estimar el esfuerzo con la cifra exacta que crean más adecuada.
   * **Fibonacci**: las estimaciones solo se pueden realizar empleando números de la sucesión de Fibonacci.
 ## Enlaces de interés de la página [Agile Alliance](https://www.agilealliance.org/)
+* [Estimación águil.](https://www.agilealliance.org/resources/sessions/secrets-of-agile-estimation-myths-math-and-methods/)
+* [Planning Poker.](https://www.agilealliance.org/glossary/poker/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'planning*20poker))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
